@@ -1,0 +1,678 @@
+:root {
+  --bg: #08121e;
+  --surface: #0c1828;
+  --card: #101b2d;
+  --card-hover: #16263d;
+
+  --border: #22384e;
+
+  --primary: #4cc9ff;
+  --primary-hover: #74d8ff;
+
+  --success: #2ecc71;
+  --danger: #ff6b6b;
+
+  --text: #f8fafc;
+  --muted: #9baec1;
+}
+
+/* ==========================
+   APP
+========================== */
+
+.stApp,
+[data-testid="stAppViewContainer"] {
+  background: var(--bg);
+
+  color: var(--text);
+
+  font-family: "Segoe UI", sans-serif;
+}
+
+.block-container {
+  max-width: 1200px;
+
+  padding-top: 2rem;
+}
+
+/* ==========================
+   HIDE STREAMLIT UI
+========================== */
+
+header[data-testid="stHeader"] {
+  background: transparent;
+}
+
+#MainMenu,
+footer {
+  visibility: hidden;
+}
+
+/* ==========================
+   TYPOGRAPHY
+========================== */
+
+h1,
+h2,
+h3 {
+  color: var(--text);
+
+  font-weight: 700;
+}
+
+h1 {
+  color: var(--primary);
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+[data-testid="stSidebar"] {
+  background: var(--surface);
+
+  border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] * {
+  color: var(--text);
+}
+
+/* ==========================
+   DASHBOARD METRICS
+========================== */
+
+[data-testid="stMetric"] {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 20px;
+}
+
+[data-testid="stMetricLabel"] {
+  color: var(--muted) !important;
+}
+
+[data-testid="stMetricValue"] {
+  color: var(--primary) !important;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.stContainer {
+  background: var(--card);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.stButton button {
+  background: var(--primary);
+
+  color: var(--bg);
+
+  border: none;
+
+  border-radius: 12px;
+
+  font-weight: 700;
+
+  min-height: 45px;
+}
+
+.stButton button:hover {
+  background: var(--primary-hover);
+}
+
+[data-testid="stFormSubmitButton"] button {
+  background: var(--primary) !important;
+  color: var(--bg) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  min-height: 46px;
+  font-weight: 800;
+}
+
+[data-testid="stFormSubmitButton"] button:hover {
+  background: var(--primary-hover) !important;
+}
+
+/* Login page: keep the submit button contained to one clear action */
+.st-key-auth-panel [data-testid="stForm"] {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+.st-key-auth-panel [data-testid="stFormSubmitButton"] {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.st-key-auth-panel [data-testid="stFormSubmitButton"] button {
+  min-height: 48px;
+  box-shadow: none;
+}
+
+.st-key-auth-panel [data-testid="stFormSubmitButton"] button p {
+  color: var(--bg) !important;
+  font-weight: 800;
+}
+
+/* Streamlit branding/deploy controls are not part of the app shell */
+header[data-testid="stHeader"],
+[data-testid="stToolbar"] {
+  display: none;
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+input,
+textarea,
+[data-baseweb="select"] > div {
+  background: var(--card) !important;
+
+  color: var(--text) !important;
+
+  border: 1px solid var(--border) !important;
+}
+
+label {
+  color: var(--text) !important;
+
+  font-weight: 600;
+}
+
+/* ==========================
+   FLIGHT LOG CARDS
+========================== */
+
+.flight-card {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  margin-bottom: 15px;
+}
+
+.flight-card:hover {
+  border-color: var(--primary);
+}
+
+/* ==========================
+   AIRCRAFT CARDS
+========================== */
+
+.aircraft-card {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 20px;
+}
+
+/* ==========================
+   DIVIDERS
+========================== */
+
+hr {
+  border-color: var(--border) !important;
+}
+
+/* Sidebar menu button */
+
+[data-testid="collapsedControl"] button {
+  background: var(--card) !important;
+
+  color: var(--primary) !important;
+
+  border: 1px solid var(--border) !important;
+}
+
+[data-testid="collapsedControl"] svg {
+  fill: var(--primary) !important;
+}
+
+.aircraft-card {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  margin-bottom: 15px;
+}
+
+.aircraft-card h3 {
+  color: var(--primary);
+}
+
+.aircraft-card:hover {
+  border-color: var(--primary);
+
+  transform: translateY(-3px);
+}
+
+.flight-card {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 22px;
+
+  margin-bottom: 18px;
+}
+
+.flight-card h3 {
+  color: var(--primary);
+}
+
+.flight-card:hover {
+  border-color: var(--primary);
+}
+
+/* ===========================
+   STREAMLIT NAVIGATION BUTTON
+=========================== */
+
+/* Top left hamburger container */
+
+[data-testid="collapsedControl"] {
+  background: var(--card) !important;
+
+  border: 1px solid var(--border) !important;
+
+  border-radius: 12px !important;
+
+  margin: 10px !important;
+
+  z-index: 9999 !important;
+}
+
+/* Button itself */
+
+[data-testid="collapsedControl"] button {
+  background: var(--card) !important;
+
+  border: none !important;
+
+  border-radius: 12px !important;
+}
+
+/* Hamburger icon */
+
+[data-testid="collapsedControl"] svg {
+  color: var(--primary) !important;
+
+  fill: var(--primary) !important;
+}
+
+/* Hover */
+
+[data-testid="collapsedControl"]:hover {
+  background: var(--card-hover) !important;
+
+  border-color: var(--primary) !important;
+}
+
+/* ===========================
+   LOGIN TABS
+=========================== */
+
+/* Tab container */
+
+[data-baseweb="tab-list"] {
+  background: var(--card) !important;
+
+  border: 1px solid var(--border) !important;
+
+  border-radius: 14px !important;
+
+  padding: 5px !important;
+}
+
+/* Tab text */
+
+[data-baseweb="tab"] {
+  color: var(--muted) !important;
+
+  font-weight: 700 !important;
+
+  background: transparent !important;
+}
+
+/* Active tab */
+
+[data-baseweb="tab"][aria-selected="true"] {
+  background: var(--primary) !important;
+
+  color: var(--bg) !important;
+
+  border-radius: 10px !important;
+}
+
+/* Tab hover */
+
+[data-baseweb="tab"]:hover {
+  color: var(--text) !important;
+}
+
+/* Tab arrows / overflow buttons */
+
+[data-baseweb="tab-list"] button {
+  color: var(--primary) !important;
+
+  background: var(--card) !important;
+}
+
+[data-baseweb="tab-list"] svg {
+  fill: var(--primary) !important;
+}
+
+/* Login text */
+
+.stTextInput label,
+.stTabs label {
+  color: var(--text) !important;
+}
+
+/* ==========================
+   PROFESSIONAL SHELL
+========================== */
+
+[data-testid="stHeader"] {
+  height: 0;
+}
+
+[data-testid="stAppViewContainer"] > .main {
+  background:
+    radial-gradient(circle at 80% 0%, rgba(76, 201, 255, 0.08), transparent 24rem),
+    var(--bg);
+}
+
+.block-container {
+  max-width: 1180px;
+  padding: 2.25rem 2.5rem 4rem;
+}
+
+[data-testid="stSidebar"] {
+  width: 248px;
+  background: #0b1726;
+  border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin: 2px 0;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label[data-selected="true"] {
+  background: rgba(76, 201, 255, 0.13);
+  border-color: rgba(76, 201, 255, 0.25);
+  color: var(--primary) !important;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 2px 8px;
+}
+
+.sidebar-brand strong {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.sidebar-brand small {
+  display: block;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 18px;
+  border-radius: 18px;
+  color: #07111d;
+  background: linear-gradient(135deg, #83dcff, #2baddd);
+  font-size: 2.1rem;
+  font-weight: 800;
+  box-shadow: 0 16px 40px rgba(76, 201, 255, 0.16);
+}
+
+.brand-mark.small {
+  width: 42px;
+  height: 42px;
+  margin: 0;
+  border-radius: 12px;
+  font-size: 1.25rem;
+}
+
+.brand-panel {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem;
+}
+
+.brand-panel h1 {
+  font-size: 3.4rem;
+  margin: 0;
+}
+
+.brand-panel p {
+  color: var(--primary);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 8px 0 24px;
+}
+
+.brand-copy {
+  max-width: 430px;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.st-key-auth-panel {
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: rgba(16, 27, 45, 0.92);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+  box-sizing: border-box;
+}
+
+.st-key-auth-panel [role="radiogroup"] {
+  margin-bottom: 18px;
+}
+
+.st-key-auth-panel [role="radiogroup"] label {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-right: 6px;
+  padding: 7px 12px;
+}
+
+.st-key-auth-panel input::placeholder {
+  color: var(--muted) !important;
+  opacity: 1;
+}
+
+@media (max-width: 720px) {
+  .brand-panel {
+    min-height: auto;
+    padding: 1rem 0.5rem;
+  }
+
+  .brand-panel h1 {
+    font-size: 2.5rem;
+  }
+
+  .brand-panel p {
+    margin-bottom: 12px;
+  }
+
+  .st-key-auth-panel {
+    max-width: none;
+    padding: 1.5rem;
+  }
+}
+
+[data-testid="stMetric"],
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stExpander"],
+[data-testid="stDataFrame"],
+.aircraft-card,
+.flight-card {
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+[data-testid="stMetric"],
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stExpander"],
+[data-testid="stDataFrame"],
+.aircraft-card,
+.flight-card {
+  will-change: transform;
+}
+
+[data-testid="stMetric"]:hover,
+[data-testid="stVerticalBlockBorderWrapper"]:hover,
+[data-testid="stExpander"]:hover,
+[data-testid="stDataFrame"]:hover,
+.aircraft-card:hover,
+.flight-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary) !important;
+  background-color: var(--card-hover);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(76, 201, 255, 0.12);
+}
+
+[data-testid="stMetric"] {
+  min-height: 118px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  background: var(--card);
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] [data-testid="stExpanderDetails"] {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+.st-key-report-total-flights,
+.st-key-report-total-hours,
+.st-key-report-total-landings,
+.st-key-report-average-flight,
+.st-key-report-longest-flight,
+.st-key-report-average-performance,
+.st-key-flight-log-card,
+[class*="st-key-aircraft-card-"] {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.st-key-report-total-flights:hover,
+.st-key-report-total-hours:hover,
+.st-key-report-total-landings:hover,
+.st-key-report-average-flight:hover,
+.st-key-report-longest-flight:hover,
+.st-key-report-average-performance:hover,
+.st-key-flight-log-card:hover,
+[class*="st-key-aircraft-card-"]:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary) !important;
+  background: var(--card-hover) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(76, 201, 255, 0.12);
+}
+
+.stContainer {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .st-key-report-total-flights,
+  .st-key-report-total-hours,
+  .st-key-report-total-landings,
+  .st-key-report-average-flight,
+  .st-key-report-longest-flight,
+  .st-key-report-average-performance,
+  .st-key-flight-log-card,
+  [class*="st-key-aircraft-card-"] {
+    transition: none;
+  }
+
+  .st-key-report-total-flights:hover,
+  .st-key-report-total-hours:hover,
+  .st-key-report-total-landings:hover,
+  .st-key-report-average-flight:hover,
+  .st-key-report-longest-flight:hover,
+  .st-key-report-average-performance:hover,
+  .st-key-flight-log-card:hover,
+  [class*="st-key-aircraft-card-"]:hover {
+    transform: none;
+  }
+}
